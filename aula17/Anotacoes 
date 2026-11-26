@@ -1,0 +1,19 @@
+Comando break 
+
+* Usando para saída de loops.  
+* Pode ser usado juntamento com rótulos (label), apesar de não ser muito utilizado 
+
+Break com rótulos: pode ser conhecido como 'goto'
+obs; não é recomendado o uso de rótulos, pois pode tornar o código confuso e difícil de manter.
+
+
+ex:
+if (i == 1) break rotulo1;
+if (i == 2) break rotulo2;
+if (i == 3) break rotulo3;
+
+---------------
+ Comando continue
+
+* Complemento o break, pois ele não sai do loop, apenas interrompe
+ a iteração atual e passa para a próxima iteração do loop.
