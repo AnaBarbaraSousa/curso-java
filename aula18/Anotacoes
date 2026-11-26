@@ -1,0 +1,13 @@
+Arrays
+
+* Estrutura de dados mais simples existente na maioria das linguagem de programação
+* Lista ordenada de dados.
+
+/Problema
+
+/* Armazenar a temperatura media por um ano/*
+
+
+> Na linguagem Java os Arrays é necesssario indicar o número de posições 
+ex: 
+double[] temperaturas = new double[365];
